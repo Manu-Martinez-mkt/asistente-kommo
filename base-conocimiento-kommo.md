@@ -43,6 +43,20 @@ Video: https://www.loom.com/share/45844fd61f814f47b3dab413349af316
 - Recomendación: compra **de forma escalonada**. Si son 3 personas con 1 licencia, agrega **una** primero y prueba; muchas veces con eso se resuelve.
 Video: https://www.loom.com/share/88c6f972363740cb81cc16bbd5bbd107
 
+### ¿Cómo doy o quito permisos a un usuario (licencia)? [USO]
+Sirve cuando hay una **licencia principal** (director/gerente) con las licencias del equipo de ventas o admisiones ligadas a ella, y quieres limitar lo que cada asesor puede ver o hacer.
+1. Parte inferior izquierda → **Configuración del espacio de trabajo** → **Gestión de usuarios**.
+2. Haz clic en el **nombre del asesor**; a la derecha aparecen sus permisos. Si es **Administrador**, todo está en verde (tiene todos los permisos).
+3. Elige **Personalizar permisos** y ajusta lo que necesites:
+   - **Ocultar un embudo:** busca el embudo en la lista y ponlo en **rojo / Denegado**. El asesor ya no podrá entrar a ese embudo ni ver sus oportunidades.
+   - **Eliminar:** recomendamos **denegar** eliminar leads (prospectos), contactos, compañías y productos. Eliminar tareas sí se puede dejar permitido.
+   - **Crear leads:** se puede bloquear, pero **no lo recomendamos** (el equipo necesita dar de alta prospectos a mano).
+   - **Exportar** leads o contactos: se permite o se niega por separado.
+   - **Inbox de chats:** quita la palomita si no quieres que tenga acceso. Ojo: el inbox es donde llegan los prospectos que piden información y requieren seguimiento inmediato.
+4. Arriba a la derecha → **Guardar**. El usuario ya no dirá "Administrador" sino **permisos personalizados**.
+- Para devolverle todo, activa de nuevo **Administrador** y guarda.
+Video: https://www.loom.com/share/c37839787f424b53ad8c289b43cb4b92
+
 ---
 
 ## 2. Configuración inicial
@@ -260,6 +274,14 @@ Video: https://www.loom.com/share/bdc215d6666849f5b0f9761684846f4a
 ### ¿Cómo registro varias compras de un mismo cliente o empresa? [USO]
 Crea un **lead nuevo por cada compra/oportunidad**, ligado a la misma **compañía** y contacto (mismo principio que el embudo postventa).
 Video (sin transcripción, revisar): https://www.loom.com/share/6f6daff0c45748dd9f34e125a335717a
+
+### ¿Cómo pongo criterios de seguimiento (consejos) en cada etapa del embudo? [USO]
+Los criterios son el **manual de qué hacer con cada lead en cada etapa**: así cualquier persona del equipo, incluso alguien nuevo, sabe exactamente qué hacer, y se evita que unos marquen una vez y se olviden y otros saturen al lead. Ejemplo para "Contactado frío": 5 seguimientos en un ciclo de ~11 días; cada seguimiento = 1 intento de llamada + 1 de WhatsApp; los seguimientos 1 y 2 en las primeras 24 horas; reglas claras para descalificar.
+1. En el embudo, esquina superior derecha → botón **Automatiza**. Aparecen todas las etapas del embudo.
+2. En la etapa que quieras, haz clic en **Añadir consejos** (sección **Experto**, hasta abajo).
+3. Escribe el criterio (ej. "Llamar al cliente cada 48 horas") → **Guardar**. La etapa ahora dice "1 consejo".
+4. Regresa al embudo para comprobarlo: al **pasar el mouse** sobre el nombre de la etapa se ve el criterio.
+Video: https://www.loom.com/share/b9e56ad1fc84430ea7f38035c125c4b5
 
 ---
 
