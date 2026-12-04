@@ -217,6 +217,16 @@ Cada vez que das un seguimiento, pon la etiqueta **Seguimiento 1, 2, 3, 4…** e
 - Criterio de referencia del taller: en ~3 semanas, **hasta 4 WhatsApps y 4 llamadas**. Si un lead de etapas altas (frío) no avanza, se descalifica. Los de etapas bajas (ya cotizados) se revisan caso por caso.
 Video: https://www.loom.com/share/fb7d98acf41c429c8916d4ebd8450351
 
+### ¿Cómo le pongo colores a las etiquetas? [USO]
+Los colores crean una jerarquía visual para ver de un vistazo cuántos toques lleva un prospecto o alguna característica que marca una etiqueta.
+1. Arriba, en la parte superior media, abre el **menú de los tres puntitos**.
+2. Entra a **Administrar etiquetas**.
+3. Da clic en el **circulito** de color junto a la etiqueta y elige el color.
+4. Da clic afuera: el cambio queda guardado.
+- Ejemplo del video: Seguimiento 3 y 4 en amarillo, Seguimiento 5 en rojo, etiquetas de cotización en verde.
+- Si no puedes cambiar los colores, probablemente no tienes permisos de administrador: lo debe hacer el administrador o el dueño de la cuenta maestra.
+Video: https://www.loom.com/share/5b16f67855f44794b03e0128f2d89d11
+
 ---
 
 ## 7. Plantillas
