@@ -1,6 +1,6 @@
 # Base de conocimiento — Asistente Kommo CRM
 
-Fuente: Manual de Onboarding Kommo CRM (Drive) + transcripciones de los tutoriales en Loom.
+Fuente: Manual de Onboarding Kommo CRM (Drive) + transcripciones de los tutoriales en Loom + guía de onboarding del agente de IA.
 Cada ficha: **Pregunta típica → Respuesta/pasos → Video**. Categoría: [USO] [TÉCNICA] [ERROR] [DESCONEXIÓN].
 Nota: en el menú nuevo de Kommo, la configuración está en la **parte inferior izquierda → Configuración del espacio de trabajo**.
 
@@ -391,6 +391,34 @@ Requiere plan con **Salesbots** (Avanzado o superior).
 5. Activa **"Dejar el mensaje sin respuesta"** para que tu equipo vea esos leads como pendientes. **No** marques "aplicar a todos los leads en esta etapa". → Finalizado.
 Video: https://www.loom.com/share/e9d57a7811e948639147ca967d93f90b
 
+### ¿Cómo pongo una etiqueta automática según el canal o la fuente del lead? [USO]
+Sirve para separar los leads por origen (un número de WhatsApp, formularios, WhatsApp Lite, etc.). Requiere plan con **Salesbots**.
+1. **Bots → Crear bot → Salesbot → Comenzar desde cero**.
+2. En **Acciones** elige **Administrar etiquetas** y selecciona la etiqueta.
+3. En el disparador **"Cuando se inicia un chat por mensaje entrante"** pon la condición de **fuente** (WhatsApp Lite, formularios o un número concreto), o elige directamente el canal en **"cualquier canal"** (funciona igual que un filtro).
+4. **Guardar y continuar**.
+- Usa una etiqueta propia para cada canal: una etiqueta genérica no distingue un lead orgánico de uno de publicidad pagada.
+Video: https://drive.google.com/file/d/1BKQ4YlJdzuD2G7Gt5wRpPXc0-FRQ1glL/view
+
+### ¿Cómo muevo leads automáticamente a otro embudo o etapa según el canal por el que llegan? [USO]
+Por ejemplo, que los leads de Instagram o redes sociales pasen solos a otro embudo. Requiere plan con **Salesbots**.
+1. **Bots → Crear bot → Salesbot → Comenzar desde cero**.
+2. En **Acciones** elige **Cambiar etapa del lead** y define el **embudo y la etapa** destino.
+3. En el disparador elige **"Cuando se inicia un chat por mensaje entrante en"** y selecciona los canales que aplican.
+4. **Guardar y continuar**.
+- En un mismo bot puedes encadenar varias acciones (por ejemplo, mover de etapa y además poner una etiqueta); no hace falta un bot por cada acción.
+Video: https://drive.google.com/file/d/1qIJIeDuCC8lRQBOpa3ePmw-CzsDhdp7H/view
+
+### ¿Cómo mando mensajes automáticos de bienvenida o fuera de horario con un salesbot? [USO]
+El salesbot puede mandar un mensaje escrito, una plantilla ya creada, una imagen o un archivo. El disparador puede aplicar a un solo canal (por ejemplo un WhatsApp) o a cualquier canal.
+1. **Bots → Crear bot → Salesbot** y agrega la acción de enviar mensaje (texto, plantilla, imagen o archivo).
+2. Para **fuera de horario**, en la condición del disparador programa el horario por bloques:
+   - Lunes a viernes: desde que termina tu jornada hasta las **23:00**, y de **00:00** hasta la hora en que entra tu equipo.
+   - Sábado y domingo: de **00:00 a 23:00**.
+3. **Guardar y continuar**.
+- Kommo no deja poner un solo rango que cruce la medianoche ni agrupar días distintos; por eso se programa en bloques. Así cubres tardes, madrugadas y fines de semana.
+Video: https://drive.google.com/file/d/1ZVii56FdJSW-vS4ZDG3wPLQmnbVKdxA2/view
+
 ---
 
 ## 13. Pendientes
@@ -711,3 +739,74 @@ Fuente: https://support.kommo.com/docs/connect-instagram-to-kommo
 3. **Lead forms:** confirma que el **formulario nuevo de la campaña** esté agregado (cada formulario nuevo de Meta se tiene que agregar) y que esté mapeado al embudo correcto.
 4. Si los leads entran por **Zapier**, revisa en Zapier que el Zap esté **encendido** y sin errores (la conexión de Facebook en Zapier también puede vencer).
 5. Si administramos tu publicidad, confirma con tu administrador de cuenta cuál es el formulario activo.
+
+---
+
+## 18. Agentes de IA (solo clientes con agente de IA en WhatsApp)
+
+Estas fichas son **solo para clientes que contrataron un agente de IA**. Ese agente se conecta a la **API oficial de WhatsApp Business** (no a WhatsApp Lite). Si el cliente no tiene agente de IA, no apliques esta sección. Lo que toca la configuración interna del agente (prompt, lógica de plantillas o de seguimientos) se coordina con su asesor de Digital Crew: deriva.
+
+### ¿Qué necesito tener listo antes de activar mi agente de IA? [USO]
+**Accesos:** cuenta de **Meta Business Suite** con acceso de administrador, cuenta de **Kommo** activa, un **número de teléfono** disponible para el agente (ver "¿Cómo preparo mi número…?") y un **método de pago** registrado en Meta.
+**Información del negocio:** descripción de tus servicios o productos, preguntas frecuentes de tu equipo o tus leads, tu proceso de venta actual (cómo califican hoy a un lead) y el nombre con el que quieres que se presente el agente.
+- Recomendamos ver los videos de esta sección en orden; cada uno es corto.
+
+### ¿Cómo creo el portafolio comercial de mi negocio en Meta? (Business Manager) [USO]
+Es la base de todo: ahí se reúnen los activos de tu empresa y ahí vivirá la cuenta de WhatsApp Business que usará tu agente. Es el primer paso de la configuración.
+Video: https://drive.google.com/file/d/1Xt-VmT1rK7W6BuNECarTeWratL6VZ0xO/view
+
+### ¿Cómo gestiono los activos de mi portafolio y anclo mi fanpage? [USO]
+Recorrido por lo que puedes manejar dentro del portafolio comercial (activos, personas y permisos) y cómo **anclar tu fanpage** para que quede dentro del portafolio.
+Video: https://drive.google.com/file/d/1Bhl2jzr6GGQLd4LOJoRd3aBRVG_kKV-V/view
+
+### ¿Cómo creo y administro mi cuenta de WhatsApp Business (WABA) y registro el número? [USO]
+Cómo dar de alta y administrar la cuenta de WhatsApp Business en Meta y registrar el número que usarán tus clientes para escribirte y desde el que responderá tu agente.
+Video: https://drive.google.com/file/d/16SEhviE4jJ6JSao5TCerVFXYg5_3MlcU/view
+
+### ¿Cómo agrego o cambio el método de pago (tarjeta) de WhatsApp en Meta? [USO]
+Meta cobra por mensaje según su categoría (marketing, utilidad, etc.) y esa tarjeta paga esos cobros. El video muestra cómo agregarla y administrarla en tu cuenta de WhatsApp Business.
+- Las dudas de cobros o facturación de Meta que no se resuelvan con el video se revisan con tu asesor.
+Video: https://drive.google.com/file/d/1SbQp1Hmtt-1gdQ2M7YW2HW8VD9QK9OGt/view
+
+### ¿Cómo preparo mi número para el agente de IA? ¿Puedo usar un número que ya tiene WhatsApp? [USO] [ERROR]
+El agente se conecta a la **API oficial de WhatsApp**, así que el número **no puede tener una cuenta de WhatsApp activa** al momento de conectarlo.
+- **Opción A, chip virgen:** el número nunca ha tenido WhatsApp. Solo necesitas la SIM activa para recibir el SMS o la llamada de verificación.
+- **Opción B, número con WhatsApp activo:** primero hay que **eliminar la cuenta de WhatsApp** de ese número y después conectarlo a la API.
+- **Importante:** no intentes migrar la cuenta ni usar la función de **"coexistencia"**: no es compatible con la API oficial. El único camino es eliminar la cuenta primero. El video muestra cómo.
+Video: https://drive.google.com/file/d/1HcLpqhJ1huoZ15M2ta9evzOymp9gOo-K/view
+
+### ¿Cómo conecto mi número de WhatsApp y mi método de pago para el agente? [USO] [TÉCNICA]
+Es el paso más técnico, pero solo se hace una vez. El video muestra:
+1. Cómo crear o vincular tu número en **Meta Business**.
+2. Cómo asociar tu **método de pago** en Meta.
+3. Cómo conectar el número a tu cuenta de **Kommo**.
+Video: https://drive.google.com/file/d/1nkpYbyXlooEs1JMExy2wa2KTjHg5LjK7/view
+
+### Al conectar mi número sale un error de la fanpage o de la cuenta de negocios [ERROR] [DESCONEXIÓN]
+Es uno de los errores más comunes en la configuración inicial y tiene solución sencilla. El video explica por qué pasa, cómo verificar que tu **fanpage** esté bien asociada a tu cuenta de **Meta Business** y los pasos para resolverlo sin perder la configuración avanzada.
+- Si después del video el error sigue, deriva con una captura del mensaje.
+Video: https://drive.google.com/file/d/1-7iD-Pf8DYAE_4rwtvEUKauVMqkKhfc4/view
+
+### ¿Cómo funciona mi agente de IA? ¿Qué pasa con un lead desde que escribe? [USO]
+El video recorre el flujo desde el punto de vista del lead: cómo entra, cómo le responde el agente, cómo lo **califica** y cómo lo **mueve por el embudo** en Kommo. También explica qué significa cada etapa, cómo distinguir leads calificados de descartados y en qué momentos se espera que tu equipo intervenga.
+Video: https://drive.google.com/file/d/1QKrHJ63CkmaCXF38KIWrvjVz8En3diYS/view
+
+### ¿Cómo pauso o desactivo el agente para atender yo una conversación? [USO]
+Sirve cuando un lead está listo para cerrar o el caso necesita un trato más personal. El video enseña cuándo conviene intervenir, cómo **pausar el agente en una conversación específica** ("quitarle el control") y cómo **reactivarlo** cuando termines.
+Video: https://drive.google.com/file/d/1kcq4KukXtroffYKmdTIAqn6wFUGgtiQ4/view
+
+### ¿Cómo edito las plantillas, imágenes o PDFs que manda mi agente? [USO]
+El agente usa plantillas de mensajes y recursos multimedia (imágenes, PDFs, videos). El video muestra dónde viven esos recursos y el prompt del agente, qué textos o recursos puedes actualizar sin riesgo y qué partes tienen lógica especial.
+- **Importante:** algunas partes del prompt y de las plantillas controlan la lógica interna del agente; cambiarlas sin avisar puede hacer que deje de funcionar bien. Si no estás seguro, escribe a tu asesor antes de editar.
+Video: https://drive.google.com/file/d/18g1Ii1LeRmksWi-KeerP11nl6ff2ZMtT/view
+
+### ¿Qué son las plantillas de WhatsApp y cómo creo una para mi agente? [USO]
+Son mensajes **preaprobados por Meta** que el agente usa para iniciar conversaciones o mandar avisos. A diferencia de los mensajes normales (de sesión, dentro de las 24 horas después de que el lead escribe), siguen un formato específico y Meta las tiene que aprobar antes de usarlas. El video explica la diferencia y cómo crear y mandar una plantilla a aprobación en **Meta Business**.
+- **Importante:** no crees ni edites plantillas que ya están activas en el agente sin avisar a tu asesor: un cambio puede cortar flujos que dependen de ellas.
+Video: https://drive.google.com/file/d/1MIvzkDtSbiZNzBd_C_34bwtkrKllinQG/view
+
+### ¿Cómo funcionan los seguimientos automáticos del agente y cómo cambio su texto? [USO]
+Son mensajes que el agente manda solo cuando un lead no ha respondido después de cierto tiempo. El video explica cuándo se disparan, dónde personalizar el texto de cada seguimiento y qué no se debe tocar.
+- **Importante:** los tiempos y condiciones de los seguimientos son parte de la lógica del agente; cambiarlos sin coordinarte con tu asesor puede afectar el flujo.
+- Plantilla para organizar los seguimientos de 24 horas: https://docs.google.com/spreadsheets/d/1UI6NQjXcx_SthyLK01Pn1bEMaEnS0abOdDzOzkTQt1o/edit
+Video: https://drive.google.com/file/d/1d9HrZ00JC-KF-P6-F8CayL9fZY1XVeA5/view
